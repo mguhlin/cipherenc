@@ -3,7 +3,8 @@ module github.com/mguhlin/cipherenc
 go 1.27.0
 
 require (
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.61.0
+	golang.org/x/sys v0.51.0
 	modernc.org/tk9.0 v1.80.1
 )
 
@@ -18,8 +19,7 @@ require (
 	github.com/ncruces/go-strftime v1.1.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	golang.org/x/image v0.48.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	modernc.org/fileutil v1.4.0 // indirect
 	modernc.org/fsm v1.3.2 // indirect
 	modernc.org/gc/v3 v3.2.0 // indirect
